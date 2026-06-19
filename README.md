@@ -102,7 +102,7 @@ Model inference → Top-K characters + confidence scores
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/<Muhammad1656>/CodeAlpha_Handwritten_Character_Recognition.git
+git clone https://github.com/Muhammad1656/CodeAlpha_Handwritten_Character_Recognition.git
 cd CodeAlpha_Handwritten_Character_Recognition
 
 # 2. (Recommended) Create a virtual environment
