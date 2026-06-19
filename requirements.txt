@@ -1,0 +1,24 @@
+# Core Deep Learning Framework
+tensorflow>=2.13.0,<2.17.0
+
+# Dataset Loader (EMNIST - Extended MNIST)
+emnist>=0.0
+
+# Computer Vision / Image Processing
+opencv-python>=4.8.0
+
+# Numerical Computing
+numpy>=1.23.0,<2.0.0
+
+# CSV data loading (used as a fallback when the emnist package's download
+# mirrors are unavailable -- see README.md Troubleshooting section)
+pandas>=1.5.0
+
+# Plotting (training curves, confusion matrix, etc.)
+matplotlib>=3.7.0
+
+# Classical ML utilities (train/val split, metrics, label encoding)
+scikit-learn>=1.3.0
+
+# Progress bars for data loading / preprocessing loops
+tqdm>=4.65.0
