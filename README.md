@@ -1,4 +1,4 @@
-# CodeAlpha_Character_Recognition
+# Character_Recognition
 
 > A production-grade deep learning pipeline for recognizing handwritten digits (0-9) and letters (A-Z) using Convolutional Neural Networks trained on the EMNIST dataset — with full support for real-world inference on custom, user-drawn images (e.g., from MS Paint).
 
